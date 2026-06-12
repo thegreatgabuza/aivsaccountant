@@ -18,6 +18,7 @@ import {
   Zap
 } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";
+import logoUrl from "./assets/logo.png";
 import { achievements, questionBank } from "./questions";
 
 const modes = [
@@ -241,14 +242,14 @@ function App() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <div className="brand-mark"><BrainCircuit size={24} /></div>
+          <div className="brand-mark"><img src={logoUrl} alt="Logo" style={{ width: '100%', height: '100%', borderRadius: 8, objectFit: 'cover' }} /></div>
           <div>
-            <strong>AI vs Accountant</strong>
+            <strong>Accountant vs AI</strong>
             <span>Trust is earned. Confidence is cheap.</span>
           </div>
         </div>
         <nav>
-          {["game", "leaderboard", "admin", "event"].map((item) => (
+          {["game", "leaderboard", "event"].map((item) => (
             <button className={view === item ? "active" : ""} onClick={() => setView(item)} key={item}>{item}</button>
           ))}
         </nav>
@@ -434,7 +435,7 @@ function Admin({ addAdminQuestion, importCsv, fakeGenerate, generated, customQue
 }
 
 function EventMode({ rows, start }) {
-  const url = "https://ai-vs-accountant.local/event/ACCA2026";
+  const url = "https://acountantvsai.vercel.app/";
   return (
     <main className="event-grid">
       <section className="glass event-hero">

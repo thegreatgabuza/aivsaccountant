@@ -141,5 +141,5 @@ app.post("/api/admin/generate-question", adminGuard, async (req, res) => {
 });
 
 app.listen(port, () => {
-  console.log(`AI vs Accountant API listening on http://127.0.0.1:${port}`);
+  console.log(`Accountant vs AI API listening on http://127.0.0.1:${port}`);
 });
